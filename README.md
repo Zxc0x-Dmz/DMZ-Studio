@@ -27,7 +27,7 @@
 
 ## Download
 
-**[Download DMZ-Studio.zip](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases/latest/download/DMZ-Studio.zip)** - Windows 10/11 64-bit, version **1.2.9**.
+**[Download DMZ-Studio.zip](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases/latest/download/DMZ-Studio.zip)** - Windows 10/11 64-bit, version **1.3.0**.
 No installer and nothing else to install. See [what's new](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases).
 
 ## Features
@@ -80,9 +80,12 @@ Turn your garments into a ready-to-use FiveM clothing resource (`.ymt` / `.meta`
 optimizer that keeps your server light. Over 128 items in a slot? It splits the pack for you. Edited something already
 in your pack? **Save back to server** writes it straight into its own files - no rebuild, originals backed up. Cars:
 design the **livery** or the **windows**, **replace stickers** in one go, or swap any texture like OpenIV.
-**Car Studio**: debadge, stickers on any window, swap or paint the mags, brighter / further lights, engine sound,
-handling, window tint and armour. See the **real car** (its own paint and textures), its **accessories**, and
-the **lights at night** before you save.
+**Car Studio**: move, resize or copy any part, debadge, stickers on every window and the body, swap or paint the mags,
+brighter / further lights, engine sound, handling and **every value of the car's data**, abilities (parachute, rocket
+boost, jump, nitrous...), a new spawn name, **your own number plates**, **seats on the roof / bonnet / windows**, window
+tint and armour. See the **real car**, its **accessories** and the **lights at night** before you save.
+Add new garments or new colours **straight into a clothing pack on your server** - no rebuild. **Settings**: themes
+(dark or light), your own colours, layout size, and **one-click updates**.
 
 </td>
 </tr>

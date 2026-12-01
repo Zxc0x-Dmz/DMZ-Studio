@@ -27,7 +27,7 @@
 
 ## Download
 
-**[Download DMZ-Studio.zip](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases/latest/download/DMZ-Studio.zip)** - Windows 10/11 64-bit, version **1.3.13**.
+**[Download DMZ-Studio.zip](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases/latest/download/DMZ-Studio.zip)** - Windows 10/11 64-bit, version **1.3.14**.
 No installer and nothing else to install. See [what's new](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases).
 
 ## Features
@@ -83,7 +83,9 @@ design the **livery** or the **windows**, **replace stickers** in one go, or swa
 **Car Studio**: move, resize or copy any part, debadge, stickers on every window and the body, swap or paint the mags,
 brighter / further lights, engine sound, handling and **every value of the car's data**, abilities (parachute, rocket
 boost, jump, nitrous...), a new spawn name, **your own number plates**, **seats on the roof / bonnet / windows**, window
-tint and armour. See the **real car**, its **accessories** and the **lights at night** before you save.
+tint and armour, the **tuning kit** (your car's parts in LS Customs, with names and performance upgrades) and a
+**kit number clash check** for the whole server. **In-game stickers**: players put your stickers on any car with
+/sticker. See the **real car**, its **accessories** and the **lights at night** before you save.
 Add new garments or new colours **straight into a clothing pack on your server** - no rebuild. **Settings**: themes
 (dark or light), your own colours, layout size, and **one-click updates**.
 
@@ -171,6 +173,8 @@ real GTA V body.
 | Same design for the other gender | - | ✅ |
 | MLO & Banners: browse signs and save them as PNG | ✅ | ✅ |
 | MLO & Banners: replace pictures, online banners | - | ✅ |
+| Texture files (.ytd): add, rename, remove textures, save as DDS | - | ✅ |
+| Car Studio: tuning kit, kit clash fix, in-game stickers resource | - | ✅ |
 | Photo Studio: pictures of every garment, car, MLO object | - | ✅ |
 | Save back to server (straight into your pack's files) | - | ✅ |
 

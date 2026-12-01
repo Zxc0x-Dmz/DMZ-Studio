@@ -27,7 +27,7 @@
 
 ## Download
 
-**[Download DMZ-Studio.zip](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases/latest/download/DMZ-Studio.zip)** - Windows 10/11 64-bit, version **1.3.14**.
+**[Download DMZ-Studio.zip](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases/latest/download/DMZ-Studio.zip)** - Windows 10/11 64-bit, version **1.4.0**.
 No installer and nothing else to install. See [what's new](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases).
 
 ## Features
@@ -84,7 +84,8 @@ design the **livery** or the **windows**, **replace stickers** in one go, or swa
 brighter / further lights, engine sound, handling and **every value of the car's data**, abilities (parachute, rocket
 boost, jump, nitrous...), a new spawn name, **your own number plates**, **seats on the roof / bonnet / windows**, window
 tint and armour, the **tuning kit** (your car's parts in LS Customs, with names and performance upgrades) and a
-**kit number clash check** for the whole server. **In-game stickers**: players put your stickers on any car with
+**kit number clash check** for the whole server, and **sirens**: police / EMS lights on any car (even an undercover
+supercar), flashing on the 3D car before you save. **In-game stickers**: players put your stickers on any car with
 /sticker. See the **real car**, its **accessories** and the **lights at night** before you save.
 Add new garments or new colours **straight into a clothing pack on your server** - no rebuild. **Settings**: themes
 (dark or light), your own colours, layout size, and **one-click updates**.
@@ -93,6 +94,13 @@ Add new garments or new colours **straight into a clothing pack on your server**
 </tr>
 <tr>
 <td colspan="2" valign="top">
+
+### 🛠️ Server Tools - one window for the whole server
+**Server Doctor** reads every resource and tells you in plain words why a car has no tuning in the mechanic, why parts
+or clothes don't show, which files two resources fight over, what's oversized or broken - and fixes the safe ones with
+one click (undo any time). **Install a downloaded car** (folder, .zip or dlc.rpf) as a clean resource, **merge** many car
+packs into one, add **add-on peds**, export your **clothing shop** (every garment with a name, price and picture for your
+shop script), **weapon skins** designed in 3D and your own **tattoos** in GTA's tattoo shops.
 
 ### 🪧 MLO & Banners - no OpenIV
 Open any MLO (mechanic shop, club, police station...) and see every sign, poster and logo. Drop your own picture on it
@@ -174,7 +182,10 @@ real GTA V body.
 | MLO & Banners: browse signs and save them as PNG | ✅ | ✅ |
 | MLO & Banners: replace pictures, online banners | - | ✅ |
 | Texture files (.ytd): add, rename, remove textures, save as DDS | - | ✅ |
-| Car Studio: tuning kit, kit clash fix, in-game stickers resource | - | ✅ |
+| Car Studio: tuning kit, kit clash fix, sirens, in-game stickers resource | - | ✅ |
+| Server Doctor: check the whole server | ✅ | ✅ |
+| Server Doctor: fix with one click | - | ✅ |
+| Install / merge cars, add-on peds, clothing shop export, weapon skins, tattoos | - | ✅ |
 | Photo Studio: pictures of every garment, car, MLO object | - | ✅ |
 | Save back to server (straight into your pack's files) | - | ✅ |
 

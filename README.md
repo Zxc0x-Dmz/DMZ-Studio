@@ -27,7 +27,7 @@
 
 ## Download
 
-**[Download DMZ-Studio.zip](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases/latest/download/DMZ-Studio.zip)** - Windows 10/11 64-bit, version **1.3.12**.
+**[Download DMZ-Studio.zip](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases/latest/download/DMZ-Studio.zip)** - Windows 10/11 64-bit, version **1.3.13**.
 No installer and nothing else to install. See [what's new](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases).
 
 ## Features
@@ -70,7 +70,7 @@ honeycomb, kevlar hybrid, glossy). Drag PNG decals straight onto the body and **
 
 ### 👕 Male + female in one click
 Put the same design on the other gender's version of the garment. **Remove patch** erases logos printed on the original
-texture.
+texture. **Remove background** cuts a photo or logo out with AI (BiRefNet) - as a layer or saved as a transparent PNG.
 
 </td>
 <td valign="top">
@@ -167,6 +167,7 @@ real GTA V body.
 | Publish designs into your clothing pack | - | ✅ |
 | Texture optimizer | analyze | ✅ |
 | Remove patch | - | ✅ |
+| Remove background from photos and logos (AI) | - | ✅ |
 | Same design for the other gender | - | ✅ |
 | MLO & Banners: browse signs and save them as PNG | ✅ | ✅ |
 | MLO & Banners: replace pictures, online banners | - | ✅ |

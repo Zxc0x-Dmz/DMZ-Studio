@@ -27,7 +27,7 @@
 
 ## Download
 
-**[Download DMZ-Studio.zip](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases/latest/download/DMZ-Studio.zip)** - Windows 10/11 64-bit, version **1.4.0**.
+**[Download DMZ-Studio.zip](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases/latest/download/DMZ-Studio.zip)** - Windows 10/11 64-bit, version **1.4.1**.
 No installer and nothing else to install. See [what's new](https://github.com/Zxc0x-Dmz/DMZ-Studio/releases).
 
 ## Features
@@ -85,7 +85,7 @@ brighter / further lights, engine sound, handling and **every value of the car's
 boost, jump, nitrous...), a new spawn name, **your own number plates**, **seats on the roof / bonnet / windows**, window
 tint and armour, the **tuning kit** (your car's parts in LS Customs, with names and performance upgrades) and a
 **kit number clash check** for the whole server, and **sirens**: police / EMS lights on any car (even an undercover
-supercar), flashing on the 3D car before you save. **In-game stickers**: players put your stickers on any car with
+supercar) - or put a **red / blue light bar on the roof** - flashing on the 3D car before you save. **In-game stickers**: players put your stickers on any car with
 /sticker. See the **real car**, its **accessories** and the **lights at night** before you save.
 Add new garments or new colours **straight into a clothing pack on your server** - no rebuild. **Settings**: themes
 (dark or light), your own colours, layout size, and **one-click updates**.
